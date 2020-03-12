@@ -1,4 +1,4 @@
-# Twitch Connection
+# Twitch connection
 
 In order to connect your twitch account to the game and display the chat, you will need both a twitch account and an access token. See [[Prerequisites]] for more info.
 
