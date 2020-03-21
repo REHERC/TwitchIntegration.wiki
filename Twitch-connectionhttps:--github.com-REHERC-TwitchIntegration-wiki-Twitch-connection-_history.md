@@ -10,7 +10,7 @@ Once the game has started, close it.
 
 ## Step 2: Twitch settings
 
-Now that the `Twitch.json` file has been generated, you will need to edit it with a text editor or (the default **notepad** will work just fine).
+Now that the `Twitch.json` file has been generated, you will need to edit it with a text editor (the default **notepad** will work just fine).
 
 The file can be found in the `<game directory>/Distance_Data/Spectrum/Plugins/<plugin directory>/Settings` folder.
 
